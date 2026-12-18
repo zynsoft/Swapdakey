@@ -3,33 +3,18 @@
 <head>
 <meta charset="utf-8">
 <title>Swap Diary</title>
-<meta name="claude:search" content="A phone-style diary, calendar and Don’ts list notepad with a pink and blue theme swap, inspired by the shared smartphone diary in the anime Your Name. Write daily entries with emoji, browse them on a calendar, and keep a versioned list of rules.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="stars"></div>
 <div class="phone" id="ph">
-  <div class="hd">
-    <div class="av" id="av">♡</div>
-    <div class="who"><input id="nm" maxlength="16" aria-label="Your name"><small id="sub"></small></div>
-    <button class="swap" id="sw">⇄ Swap</button>
-  </div>
-  <div class="tabs" id="tabs">
-    <button data-v="diary">Diary</button><button data-v="cal">Calendar</button><button data-v="dont">Don’ts</button>
-    <i class="ind" id="ind"></i>
+  <div class="top">
+    <div class="seg" id="seg"><button data-v="entries">Entries</button><button data-v="cal">Calendar</button><button data-v="diary">Diary</button></div>
+    <h1 id="ttl">Diary</h1>
   </div>
   <main id="mn"></main>
-  <button class="fab" id="fab" aria-label="Write today’s entry">✎</button>
-  <div class="sheet" id="sheet">
-    <div class="sh"><span class="sv" id="sv">Saved ✓</span><button class="x" id="cl" aria-label="Close">✕</button><small id="shm"></small><div class="n" id="shn"></div><small id="shw"></small></div>
-    <div class="paper"><input id="ti" placeholder="Title" maxlength="40"><textarea id="tx" placeholder="What happened today?"></textarea></div>
-    <div class="bar">
-      <div class="pick" id="pk"></div>
-      <button id="b1" aria-label="Emoji">☺</button><button id="b2" aria-label="Sparkle">✨</button><button id="b3" aria-label="Heart">♥</button><button id="b4" aria-label="Mood">☀</button><button class="dl" id="dl" aria-label="Delete">🗑</button>
-    </div>
-  </div>
+  <div class="sheet" id="sheet"></div>
   <div class="toast" id="ts"></div>
 </div>
 <script src="script.js"></script>
