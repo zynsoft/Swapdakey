@@ -49,7 +49,7 @@ function dontOpen(){
   $("sheet").innerHTML=h;$("sheet").classList.add("open");
 }
 function addRule(){var v=$("ni").value.trim();if(!v)return;if(!/^don.?t|^no |^never/i.test(v))v="Don’t "+v;D.dont.items.push({t:v,d:0});D.dont.v++;save();dontOpen();toast("Rule added · Ver."+D.dont.v)}
-function shift(n){commit();var d=pd(cd);d.setDate(d.getDate()+n);cd=k(d);anim=n>0?"su":"sd";render()}
+function shift(n){commit();var d=pd(cd);d.setDate(d.getDate()+n);cd=k(d);anim=n>0?"sl":"sr";render()}
 
 $("seg").onclick=function(e){var v=e.target.dataset.v;if(v){if(v==="diary")cd=cd||today;go(v,v==="diary"?"su":"")}};
 $("mn").addEventListener("click",function(e){
@@ -84,7 +84,7 @@ window.addEventListener("pointerup",function(e){
   if(w==="cal"){
     if(Math.abs(dy)>Math.abs(dx)&&dy<0){var t=new Date();cd=(t.getMonth()===cur.getMonth()&&t.getFullYear()===cur.getFullYear())?today:k(new Date(cur.getFullYear(),cur.getMonth(),1));go("diary","su")}
     else if(Math.abs(dx)>Math.abs(dy)){cur=new Date(cur.getFullYear(),cur.getMonth()+(dx<0?1:-1),1);render()}
-  }else if(Math.abs(dy)>Math.abs(dx)){shift(dy<0?1:-1)}
+  }else if(Math.abs(dx)>Math.abs(dy)){shift(dx<0?1:-1)}
 });
 window.addEventListener("pointercancel",function(){on=null});
 render();
